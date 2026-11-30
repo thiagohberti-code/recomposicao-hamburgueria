@@ -3,7 +3,7 @@
 // lanche_form.php - CADASTRAR (sem id) e EDITAR (com id)
 // =========================================================
 require 'includes/verifica_sessao.php';
-require 'includes/conexao.php';
+require 'includes/conexao.php'; 
 
 $id = isset($_GET['id']) ? (int) $_GET['id'] : 0;
 $lanche = ['nome' => '', 'categoria' => '', 'preco' => ''];
